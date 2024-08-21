@@ -5,7 +5,7 @@ Welcome to the proyecto-integrador-mobile-2024 wiki!
 ---------------------------------------------------
 
 ### Se adjunta el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
-
+https://docs.google.com/document/d/1TGNZ0KIU5ys45GsJ93RkJHMlEnSu1jE7mf9SVUqNTsA/edit?usp=sharing
 
 
 ---------------------------------------------------
