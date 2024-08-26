@@ -19,8 +19,3 @@ https://docs.google.com/spreadsheets/d/1iy9yNLTs9xAghasHoovbJ6nQ8ubC_gbk/edit?us
 ## Tienda de campeones: Se adjunta bitacora de trabajo en donde se registran las reuniones del equipo: 
 https://www.canva.com/design/DAGOfC3TsR8/hsxSid9fEobf0tZQRwY87Q/edit?utm_content=DAGOfC3TsR8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-----------------------------------------------------------------------------------------------------------------------------------------------
-
-[![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
-
-© 2023 Equipo Nombre. Todos los derechos reservados. | [Política de Privacidad](URL_DE_LA_POLÍTICA_DE_PRIVACIDAD) | [Términos de Uso](URL_DE_LOS_TÉRMINOS_DE_USO)
