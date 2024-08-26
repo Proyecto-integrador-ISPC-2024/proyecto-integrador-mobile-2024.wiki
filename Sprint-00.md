@@ -27,34 +27,6 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 * **Nombre del Proyecto:** Tienda de Campeones - Venta de Remeras Retro de Campeones Mundialistas FIFA
 -------------------------------------------------------
 
-### Descripción de casos de uso: 
-* Se adjunta la descripción de los casos de uso en el siguiente enlace: 
-
----------------------------------------------------
-## Scrum Planning:
-
-   ### Spring Backlog:
-Expectativas del sprint: Reunir el equipo completo, retomar “Tienda de Campeones” y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
-- Configuración de Github.
-- Definir continuidad de proyecto “Tienda de Campeones” para aplicación móvil.
-- Completar documentación.
-- Plantear historias de usuario.
-- Plantear tareas y responsabilidades (issues).
-- Diseñar aplicación en figma, basada en la usabilidad.
-----------------------------------------------------
-
-### Responsabilidades: 
-* Retomar proyecto integrador “Tienda de Campeones”, redefinir objetivos, dar a conocer el trabajo a desarrolladores nuevos en el equipo.
-* Rellenar bitacora.
-* Github: Crear nueva organización y repositorio. Organizar kanban, Crear issues. Completar Wiki.
-* Completar documentación formato ieee-830.
-* Completar historias de usuario.
-* Redactar las issues.
-* Diseñar las pantallas en Figma.
-* Crear UI kit. 
-* Enviar documentación al finalizar el sprint.
-
----------------------------------------------------
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
 ************************************
