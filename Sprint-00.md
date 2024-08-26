@@ -31,7 +31,7 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 Duración estimada de las dailies: 20-45 minutos
 ************************************
 
-### Daily Scrum _21/08/2024_
+Daily Scrum _21/08/2024_
 - Nos reunimos todos los integrantes via Discord para integrar nuevos desarrolladores al equipo, dar continuidad al proyecto “Tienda de campeones” y organizar tareas.
 
 ---------------------------------------------------
@@ -45,6 +45,3 @@ Daily Scrum _24/8/2024_:
 - Se reúnen via discord Albano, Valentina, Gustavo, Cristian, Victoria, Jesica y Denisse para actualizar historias de usuario, documento IEEE.830 y mostrar avances del diseño de la app. Discutimos las restricciones de la app.
 
 --------------------------------------------------
-
-### Inconvenientes: 
-Sin inconvenientes mayores que impidan el desarrollo del sistema.
