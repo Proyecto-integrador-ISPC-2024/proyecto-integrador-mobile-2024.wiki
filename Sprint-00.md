@@ -45,3 +45,18 @@ Daily Scrum _24/8/2024_:
 - Se reúnen via discord Albano, Valentina, Gustavo, Cristian, Victoria, Jesica y Denisse para actualizar historias de usuario, documento IEEE.830 y mostrar avances del diseño de la app. Discutimos las restricciones de la app.
 
 --------------------------------------------------
+
+Daily Scrum _26/8/2024_: 
+- Se reúne todo el equipo vía Discord. Comentamos avances del sprint sobre las características del proyecto y el diseño de la aplicación. Repasamos funcionalidades.
+
+--------------------------------------------------
+
+Daily Scrum _28/8/2024_: 
+- Se reúne todo el equipo vía Discord, para concretar tareas restantes del sprint 00. Hicimos énfasis en las issues para el sprint 1.
+
+--------------------------------------------------
+
+Daily Scrum _29/8/2024_: 
+- Retrospective. Comentamos sobre lo que salió bien, qué podemos mejorar y plan de acción para el sprint siguiente.
+
+--------------------------------------------------
