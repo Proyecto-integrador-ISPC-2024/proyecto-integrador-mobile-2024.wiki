@@ -42,5 +42,32 @@ Daily Scrum _03/09/2024_
 
 ---------------------------------------------------
 
-Daily Scrum _07/08/2024_: 
+Daily Scrum _07/08/2024_
 - Se comenta vía Whatsapp avances con repositorio y Activities.
+
+---------------------------------------------------
+
+Daily Scrum _09/09/2024_
+- Se reúnen via Discord Gustavo, Jesica, Cristian y Denisse. Comentamos avance de activities de productos, about us, contacto y perfil Resolvimos dudas sobre contenido y requerimientos del sprint.
+
+---------------------------------------------------
+
+Daily Scrum _11/09/2024_
+- Se reúnen via Discord Gustavo, Jesica, Cristian, Victoria, Lautaro y Denisse para plantear cambios de diseño y confirmamos avances de la aplicación y desarrollo. 
+
+---------------------------------------------------
+
+Daily Scrum _12/09/2024_
+- Se reúnen via Discord Victoria, Cristian, Gustavo y Denisse. Mostrar avances en dashboard y Solucionar conflictos de Github. Corregimos los ítems detallados por la profesora en la devolución del sprint 0.
+
+---------------------------------------------------
+
+Daily Scrum _13/09/2024_
+- Se reúnen via Discord Victoria, Cristian, Gustavo y Denisse. Realizamos correcciones del sprint 0 para el sprint 1.
+
+---------------------------------------------------
+
+Daily Scrum _16/09/2024_
+- Se reúnen via Discord Jesica, Julieta, Cristian, Gustavo, Lautaro, Victoria, Denisse para comentar avances sobre la aplicación, diseño de seguridad y test cases.
+
+
