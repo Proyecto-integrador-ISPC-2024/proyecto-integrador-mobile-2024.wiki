@@ -21,10 +21,15 @@ Gestión de Proyecto
 * Negrete, Julieta de los Ángeles 
 * Pena, Lautaro
 * Sabeff, Denisse
-* Scarponi, Pablo 
 * Tachini, Valentina
 * Toscano, Gustavo 
 * Urcola, Ma. Victoria 
+
+* Scarponi, Pablo⁽¹⁾
+
+---------------------------------------------------
+
+⁽¹⁾ Lamentablemente, debido a circunstancias personales, el miembro del equipo Pablo Scarponi no podrá continuar participando en el proyecto por el momento. Dado este cambio en la composición del equipo, hemos reorganizado las responsabilidades y tareas asignadas para garantizar la continuidad del proyecto. 
 
 ---------------------------------------------------
 ## Definición del Proyecto:
@@ -69,5 +74,7 @@ Daily Scrum _13/09/2024_
 
 Daily Scrum _16/09/2024_
 - Se reúnen via Discord Jesica, Julieta, Cristian, Gustavo, Lautaro, Victoria, Denisse para comentar avances sobre la aplicación, diseño de seguridad y test cases.
+
+
 
 
