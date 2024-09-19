@@ -82,5 +82,14 @@ Daily Scrum _18/09/2024_
 - Se reúne todo el equipo vía Discord. Se hizo un repaso general de los requerimientos del sprint y realizamos retrospective.
 
 
+--------------------------------------------------
 
+### Enlace a capturas de pantalla de Tienda de campeones, correspondientes al sprint 1 desarrollado en Android Studio.
 
+- https://drive.google.com/drive/folders/1KMxWfbQK2aPJ3akm0q9R84gVUZoAQ7b8
+
+------------------------------------------------------
+
+## Enlace al video en donde se ejemplifica la navegación de la aplicación Tienda de Campeones.
+
+- https://drive.google.com/file/d/1gz61KzZwj4bNkcqdBWcbArBa8uW6nuAS/view
