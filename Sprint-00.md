@@ -6,6 +6,7 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
 
 ## Ceremonias de Scrum:
+Aclaración: las ceremonias SCRUM estan detalladas y centralizadas en el documento bitacora de trabajo en canva, que esta adjunto en la pagina "home" de la wiki.
 
 ### Definimos como Scrum Master a : 
 * Cristian Recabarren 
