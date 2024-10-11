@@ -56,14 +56,7 @@ Daily Scrum _03/09/2024_
 Daily Scrum _03/09/2024_
 - 
 
---------------------------------------------------
-
-### Enlace a capturas de pantalla de Tienda de campeones, correspondientes al sprint 1 desarrollado en Android Studio.
-
-- https://drive.google.com/drive/folders/1KMxWfbQK2aPJ3akm0q9R84gVUZoAQ7b8
-
 ------------------------------------------------------
 
-## Enlace al video en donde se ejemplifica la navegación de la aplicación Tienda de Campeones.
+## Enlace al video en donde se explica el funcionamiento de la aplicación
 
-- https://drive.google.com/file/d/1gz61KzZwj4bNkcqdBWcbArBa8uW6nuAS/view
