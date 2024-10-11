@@ -10,7 +10,7 @@ También mantendremos una gestión de proyecto organizada mediante la actualizac
 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
 
-Gestión de Proyecto
+# Gestión de Proyecto
 
 ## Ceremonias de Scrum:
 Aclaración: las ceremonias SCRUM estan detalladas y centralizadas en el documento bitacora de trabajo en canva, que esta adjunto en la pagina "home" de la wiki.
