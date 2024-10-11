@@ -1,9 +1,11 @@
 # Proyecto Integrador Módulo Programador de Aplicaciones Móviles - TSDWAD - 2023
 ## Equipo: DevTeamCba
 
-Durante este primer sprint, nos enfocaremos en revisar y actualizar el modelo relacional y el script de la base de datos, así como en desarrollar el backend y frontend necesarios para una navegación fluida dentro de la aplicación. Además, implementaremos una pantalla de contacto y documentaremos el proceso de navegación mediante un video y capturas de pantalla.
+En este segundo sprint, hemos trabajado en la conexión con el backend, alojado en PythonAnywhere, utilizando Retrofit para realizar las peticiones. Nos encargamos de desarrollar dos CRUDs: uno para productos/servicios y otro para usuarios. También, nuestro objetivo es avanzar en la funcionalidad completa de la aplicación. Implementamos la autenticación mediante JWT y la autorización basada en roles. Durante este sprint, también hemos puesto un énfasis especial en mejorar la usabilidad y accesibilidad de la aplicación.
 
-Como desarrolladores en formación, nuestro objetivo es construir una aplicación móvil que sea no solo funcional, sino también intuitiva y amigable para los usuarios. Implementaremos casos de prueba para asegurar la calidad del software, y diseñaremos un plan de seguridad sólido que prevenga vulnerabilidades y ataques. También mantendremos una gestión de proyecto organizada mediante la actualización continua del repositorio, la documentación en la WIKI y el seguimiento del progreso a través de milestones y un Kanban eficiente.
+Realizaremos los casos de prueba para la sección de testing y redactaremos las políticas de seguridad, tomando como base el plan de seguridad elaborado en el sprint anterior. Además, comenzaremos a aplicar algunas de estas políticas en la aplicación.
+
+También mantendremos una gestión de proyecto organizada mediante la actualización continua del repositorio, la documentación en la WIKI y el seguimiento del progreso a través de milestone y un Kanban eficiente. Registramos nuestro proceso en la bitacora de trabajo.
 
 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
