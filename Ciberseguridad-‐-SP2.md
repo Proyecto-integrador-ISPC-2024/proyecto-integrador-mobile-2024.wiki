@@ -2,5 +2,6 @@
 ## Ciberseguridad interrelación con testing
 Enlace a la planilla 
 https://docs.google.com/spreadsheets/d/1boW9Tut9Z5gEJDefR_DiaZfRX3qj5yTP_htDqu6S2V0/edit?usp=sharing 
+Aclaración: La planilla correspondiente a esta sección es la nro 2 del documento.
 
 ## Políticas de seguridad:
