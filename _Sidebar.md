@@ -11,3 +11,5 @@
 * [Sprint 02](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Sprint-02)
 
 * [Cibserseguridad SP2](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Ciberseguridad-%E2%80%90-SP2)
+
+* [Testing SP2](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Testing-SP2)
