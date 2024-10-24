@@ -45,18 +45,56 @@ Duración estimada de las dailies: 20-45 minutos
 
 ************************************
 
-Daily Scrum _03/09/2024_
-- 
+Daily Scrum _27/09/2024_
+- Comunicación vía Discord: Todo el equipo. Desarrollar planning a través de la plataforma MIRO, tiempo estimado: 1:30hs. Definir sprint backlog, responsabilidades, prioridades.
 
 ---------------------------------------------------
-Daily Scrum _03/09/2024_
-- 
+Daily Scrum _30/09/2024_
+- Se reúnen vía Discord Cristian, Lautaro, Denisse y Victoria. Objetivos de la reunión: Comentamos y reunimos información en base a las conclusiones sacadas en la planning. Revisamos el Plan de Seguridad.
+
 
 ---------------------------------------------------
-Daily Scrum _03/09/2024_
-- 
+Daily Scrum _01/10/2024_
+- Comunicación vía Discord: Cristian, Gustavo, Jesica, Valentina, Julieta, Lautaro, Denisse y Victoria. Resolvimos dudas sobre el comienzo del proceso de desarrollo y responsabilidades. Definimos issues.
 
 ------------------------------------------------------
+Daily Scrum _03/10/2024_
+Se reúnen vía Discord Cristian, Gustavo, Jesica, Valentina, Julieta, Lautaro, Denisse y Victoria. Actualizamos Documentación: test case y sprint backlog.
 
-## Enlace al video en donde se explica el funcionamiento de la aplicación
+------------------------------------------------------
+Daily Scrum _08/10/2024_
+Se reúne vía Discord: todo el equipo Comentamos avances del código en android studio.
 
+------------------------------------------------------
+Daily Scrum _11/10/2024_
+Se reúnen vía Discord: Valentina, Victoria, Julieta, Cristian, Gustavo y Denisse.para comentar avances del código en android studio, en relación a productos pedidos y usuarios. Se comentaron dudas sobre desarrollo de productos y pago.
+
+------------------------------------------------------
+Daily Scrum _14/10/2024_
+Se comunican vía discord Cristian, Lautaro, Gustavo y Denisse para solucionar error de código con el id de usuario y métodos de pago.
+
+------------------------------------------------------
+Daily Scrum _15/10/2024_
+Se reúnen vía Discord Cristian, Albano, Julieta, Victoria, Gustavo, Jesica y Denisse. Comentamos avances en el desarrollo del proyecto y políticas de seguridad.
+
+------------------------------------------------------
+Daily Scrum _17/10/2024_
+Se reúnen via Discord: Cristian, Albano, Julieta, Lautaro, Victoria, Gustavo, Jesica y Denisse. Se comentaron avances sobre el desarrollo de producto, carrito y pedidos.
+
+------------------------------------------------------
+Daily Scrum _18/10/2024_
+Se reúnen vía Discord Cristian, Julieta, Lautaro, Victoria, Gustavo, Jesica y Denisse. Comentar avances en el desarrollo de carrito y pedidos. Avances sobre documento de políticas de seguridad y discutimos sobre accesibilidad en la aplicación
+
+------------------------------------------------------
+Daily Scrum _21/10/2024_
+Se reúnen Victoria, Cristian y Denisse via Discord para mostrar avances en el desarrollo de carrito y seguridad de la app, en relación a casos de prueba.
+
+------------------------------------------------------
+Daily Scrum _22/10/2024_
+Se reúnen via Discord Cristian, Albano, Julieta, Lautaro, Victoria, Gustavo, Jesica y Denisse. Se comentaron avances en el desarrollo de edición de usuarios (resolver error) y en relación a pedidos.
+
+------------------------------------------------------
+Daily Scrum _23/10/2024_
+Se reúne todo el equipo vía Discord para terminar detalles para  la entrega, grabar demo y retrospective
+
+------------------------------------------------------
