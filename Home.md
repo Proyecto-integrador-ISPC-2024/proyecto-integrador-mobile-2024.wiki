@@ -22,5 +22,5 @@ https://www.canva.com/design/DAGOfC3TsR8/hsxSid9fEobf0tZQRwY87Q/edit?utm_content
 ---------------------------------------------------------------------------------------------------------------
 
 
-Se adjunta enlace al video descriptivo de la aplicación desarrollada :
+## Se adjunta enlace al video descriptivo de la aplicación desarrollada :
 https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=sharing
