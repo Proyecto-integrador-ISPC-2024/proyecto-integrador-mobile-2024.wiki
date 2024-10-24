@@ -19,3 +19,8 @@ https://docs.google.com/spreadsheets/d/1iy9yNLTs9xAghasHoovbJ6nQ8ubC_gbk/edit?us
 ## Tienda de campeones: Se adjunta bitacora de trabajo en donde se registran las reuniones del equipo: 
 https://www.canva.com/design/DAGOfC3TsR8/hsxSid9fEobf0tZQRwY87Q/edit?utm_content=DAGOfC3TsR8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
+---------------------------------------------------------------------------------------------------------------
+
+
+Se adjunta enlace al video descriptivo de la aplicación desarrollada :
+https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=sharing
