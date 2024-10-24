@@ -98,3 +98,6 @@ Daily Scrum _23/10/2024_
 Se reúne todo el equipo vía Discord para terminar detalles para  la entrega, grabar demo y retrospective
 
 ------------------------------------------------------
+
+Se adjunta enlace al video descriptivo de la aplicación desarrollada :
+https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=sharing
