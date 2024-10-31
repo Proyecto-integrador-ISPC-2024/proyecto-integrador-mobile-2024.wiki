@@ -6,7 +6,7 @@
 
 * [Ciberseguridad](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Ciberseguridad)
 
-* [Testing](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Test-Cases)
+* [Testing](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Testing)
 
 * [Sprint 02](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Sprint-02)
 
